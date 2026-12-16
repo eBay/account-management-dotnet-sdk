@@ -582,7 +582,7 @@ namespace EBay.AccountManagement.Generated.GraphQL
         /// <summary>
         /// The buyer's bidding activity with a specific seller, expressed as a percentage of their total bidding activity. This value will be rounded to the nearest whole number and will always have a non-null value. If the buyer has not placed any bids with any sellers, or has not bid on items from the given seller within the last 30 days, this field will be set to `0`.
         /// </summary>
-        public string BidsWithSellerPercentage { get; }
+        public int BidsWithSellerPercentage { get; }
         /// <summary>
         /// This array shows details of the user bids at listing level and includes bid count, listing category, and most recent bid. This array is returned as empty if the user has placed no bids.
         /// </summary>
@@ -2489,7 +2489,7 @@ namespace EBay.AccountManagement.Generated.GraphQL
     /// </summary>
     public partial class ItemBiddingActivity_ItemBiddingActivity_ItemBiddingActivity_LeadingBid_BuyerBiddingSummary_BuyerBiddingSummary : global::System.IEquatable<ItemBiddingActivity_ItemBiddingActivity_ItemBiddingActivity_LeadingBid_BuyerBiddingSummary_BuyerBiddingSummary>, IItemBiddingActivity_ItemBiddingActivity_ItemBiddingActivity_LeadingBid_BuyerBiddingSummary_BuyerBiddingSummary
     {
-        public ItemBiddingActivity_ItemBiddingActivity_ItemBiddingActivity_LeadingBid_BuyerBiddingSummary_BuyerBiddingSummary(string bidsWithSellerPercentage, global::System.Collections.Generic.IReadOnlyList<IItemBiddingActivity_ItemBiddingActivity_ItemBiddingActivity_LeadingBid_BuyerBiddingSummary_ItemBids> itemBids, int totalBidCount, int retractedBidCount, int uniqueListingCategoryBidCount, int uniqueSellerBidCount)
+        public ItemBiddingActivity_ItemBiddingActivity_ItemBiddingActivity_LeadingBid_BuyerBiddingSummary_BuyerBiddingSummary(int bidsWithSellerPercentage, global::System.Collections.Generic.IReadOnlyList<IItemBiddingActivity_ItemBiddingActivity_ItemBiddingActivity_LeadingBid_BuyerBiddingSummary_ItemBids> itemBids, int totalBidCount, int retractedBidCount, int uniqueListingCategoryBidCount, int uniqueSellerBidCount)
         {
             this.BidsWithSellerPercentage = bidsWithSellerPercentage;
             this.ItemBids = itemBids;
@@ -2502,7 +2502,7 @@ namespace EBay.AccountManagement.Generated.GraphQL
         /// <summary>
         /// The buyer's bidding activity with a specific seller, expressed as a percentage of their total bidding activity. This value will be rounded to the nearest whole number and will always have a non-null value. If the buyer has not placed any bids with any sellers, or has not bid on items from the given seller within the last 30 days, this field will be set to `0`.
         /// </summary>
-        public string BidsWithSellerPercentage { get; }
+        public int BidsWithSellerPercentage { get; }
 
         /// <summary>
         /// This array shows details of the user bids at listing level and includes bid count, listing category, and most recent bid. This array is returned as empty if the user has placed no bids.
@@ -2579,10 +2579,7 @@ namespace EBay.AccountManagement.Generated.GraphQL
             unchecked
             {
                 int hash = 5;
-                if (BidsWithSellerPercentage is not null)
-                {
-                    hash ^= 397 * BidsWithSellerPercentage.GetHashCode();
-                }
+                hash ^= 397 * BidsWithSellerPercentage.GetHashCode();
                 hash ^= 397 * GraphQLJson.SequenceHash(ItemBids);
                 hash ^= 397 * TotalBidCount.GetHashCode();
                 hash ^= 397 * RetractedBidCount.GetHashCode();
@@ -3968,7 +3965,7 @@ namespace EBay.AccountManagement.Generated.GraphQL
         {
             GraphQLJson.EnsureTypename(element, "BuyerBiddingSummary", "IItemBiddingActivity_ItemBiddingActivity_ItemBiddingActivity_LeadingBid_BuyerBiddingSummary");
             return new ItemBiddingActivity_ItemBiddingActivity_ItemBiddingActivity_LeadingBid_BuyerBiddingSummary_BuyerBiddingSummary(
-                    GraphQLJson.ReadString(GraphQLJson.Required(element, "bidsWithSellerPercentage")),
+                    GraphQLJson.ReadInt32(GraphQLJson.Required(element, "bidsWithSellerPercentage")),
                     GraphQLJson.ReadList(GraphQLJson.Required(element, "itemBids"), i0 => Parse_ItemBiddingActivity_ItemBiddingActivity_ItemBiddingActivity_LeadingBid_BuyerBiddingSummary_ItemBids(i0)),
                     GraphQLJson.ReadInt32(GraphQLJson.Required(element, "totalBidCount")),
                     GraphQLJson.ReadInt32(GraphQLJson.Required(element, "retractedBidCount")),
