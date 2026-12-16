@@ -51,7 +51,7 @@ public sealed class AccountV1Client
             {
                 cfg.QueryParameters.PolicyTypes = policyTypes;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -72,7 +72,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Custom_policy.EmptyPathSegment.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -88,7 +88,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Custom_policy[customPolicyId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -107,7 +107,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Custom_policy[customPolicyId].PutAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -125,7 +125,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Fulfillment_policy.EmptyPathSegment.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -141,7 +141,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Fulfillment_policy[fulfillmentPolicyId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -158,7 +158,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Fulfillment_policy[fulfillmentPolicyId].PutAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -174,7 +174,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Fulfillment_policy[fulfillmentPolicyId].DeleteAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -191,7 +191,7 @@ public sealed class AccountV1Client
             () => _kiota.Fulfillment_policy.GetAsync(cfg =>
         {
             cfg.QueryParameters.MarketplaceId = marketplaceId;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -210,7 +210,7 @@ public sealed class AccountV1Client
         {
             cfg.QueryParameters.MarketplaceId = marketplaceId;
             cfg.QueryParameters.Name = name;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -227,7 +227,7 @@ public sealed class AccountV1Client
             () => _kiota.Payment_policy.GetAsync(cfg =>
         {
             cfg.QueryParameters.MarketplaceId = marketplaceId;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -245,7 +245,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Payment_policy.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -261,7 +261,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Payment_policy[paymentPolicyId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -278,7 +278,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Payment_policy[paymentPolicyId].PutAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -294,7 +294,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Payment_policy[paymentPolicyId].DeleteAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -313,7 +313,7 @@ public sealed class AccountV1Client
         {
             cfg.QueryParameters.MarketplaceId = marketplaceId;
             cfg.QueryParameters.Name = name;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -331,7 +331,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Payments_program[marketplaceId][paymentsProgramType].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -349,7 +349,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Payments_program[marketplaceId][paymentsProgramType].Onboarding.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -364,7 +364,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Privilege.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -379,7 +379,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Program.Get_opted_in_programs.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -396,7 +396,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Program.Opt_in.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -412,7 +412,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Program.Opt_out.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -435,7 +435,7 @@ public sealed class AccountV1Client
             {
                 cfg.QueryParameters.CountryCode = countryCode;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -452,7 +452,7 @@ public sealed class AccountV1Client
             () => _kiota.Return_policy.GetAsync(cfg =>
         {
             cfg.QueryParameters.MarketplaceId = marketplaceId;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -471,7 +471,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Return_policy.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -487,7 +487,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Return_policy[returnPolicyId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -504,7 +504,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Return_policy[returnPolicyId].PutAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -520,7 +520,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Return_policy[returnPolicyId].DeleteAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -539,7 +539,7 @@ public sealed class AccountV1Client
         {
             cfg.QueryParameters.MarketplaceId = marketplaceId;
             cfg.QueryParameters.Name = name;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -572,7 +572,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Bulk_create_or_replace_sales_tax.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -598,7 +598,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Sales_tax[countryCode][jurisdictionId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -629,7 +629,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Sales_tax[countryCode][jurisdictionId].PutAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -647,7 +647,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Sales_tax[countryCode][jurisdictionId].DeleteAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -673,7 +673,7 @@ public sealed class AccountV1Client
             () => _kiota.Sales_tax.GetAsync(cfg =>
         {
             cfg.QueryParameters.CountryCode = countryCode;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -698,7 +698,7 @@ public sealed class AccountV1Client
             {
                 cfg.QueryParameters.ContinuationToken = continuationToken;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -713,7 +713,7 @@ public sealed class AccountV1Client
             accessToken,
             () => _kiota.Kyc.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -735,6 +735,6 @@ public sealed class AccountV1Client
                 cfg.QueryParameters.ProgramTypes = programTypes;
             }
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 }
