@@ -47,7 +47,7 @@ public sealed class AccountV2Client
             accessToken,
             () => _kiota.Rate_table[rateTableId].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -64,7 +64,7 @@ public sealed class AccountV2Client
             accessToken,
             () => _kiota.Rate_table[rateTableId].Update_shipping_cost.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -79,7 +79,7 @@ public sealed class AccountV2Client
             accessToken,
             () => _kiota.Payout_settings.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -95,7 +95,7 @@ public sealed class AccountV2Client
             accessToken,
             () => _kiota.Payout_settings.Update_percentage.PostAsync(body, cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -113,7 +113,7 @@ public sealed class AccountV2Client
             () => _kiota.Combined_shipping_rules.Create_calculated_shipping_rules.PostAsync(body, cfg =>
         {
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -131,7 +131,7 @@ public sealed class AccountV2Client
             () => _kiota.Combined_shipping_rules.Create_flat_shipping_rules.PostAsync(body, cfg =>
         {
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -149,7 +149,7 @@ public sealed class AccountV2Client
             () => _kiota.Combined_shipping_rules.Create_promotional_shipping_rule.PostAsync(body, cfg =>
         {
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -166,7 +166,7 @@ public sealed class AccountV2Client
             () => _kiota.Combined_shipping_rules.GetAsync(cfg =>
         {
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -184,7 +184,7 @@ public sealed class AccountV2Client
             () => _kiota.Combined_shipping_rules.Update_calculated_shipping_rules.PostAsync(body, cfg =>
         {
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -202,7 +202,7 @@ public sealed class AccountV2Client
             () => _kiota.Combined_shipping_rules.Update_combined_payments.PostAsync(body, cfg =>
         {
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -220,7 +220,7 @@ public sealed class AccountV2Client
             () => _kiota.Combined_shipping_rules.Update_flat_shipping_rules.PostAsync(body, cfg =>
         {
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -238,7 +238,7 @@ public sealed class AccountV2Client
             () => _kiota.Combined_shipping_rules.Update_promotional_shipping_rule.PostAsync(body, cfg =>
         {
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -260,7 +260,7 @@ public sealed class AccountV2Client
                 cfg.QueryParameters.Fieldgroups = fieldgroups;
             }
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -278,6 +278,6 @@ public sealed class AccountV2Client
             () => _kiota.User_preferences.PatchAsync(body, cfg =>
         {
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 }
