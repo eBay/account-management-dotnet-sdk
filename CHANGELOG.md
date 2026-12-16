@@ -5,6 +5,7 @@
 **Breaking changes**
 - The following operations were removed from `AccountGraphQLClient`:
   - `UserAsync`
+- `ItemBiddingActivityAsync`: `BidsWithSellerPercentage` is now `int` instead of `string`. The API returns a whole number, such as `20`.
 
 ## 0.5.1 (12/11/2026)
 
