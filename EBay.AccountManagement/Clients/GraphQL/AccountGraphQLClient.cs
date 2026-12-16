@@ -128,21 +128,6 @@ public sealed class AccountGraphQLClient
             return result.Data?.RemoveFromWatchList;
         });
 
-    public Task<IUser_User?> UserAsync(
-        string? accessToken = null,
-        CancellationToken ct = default)
-        => _tokenContext.RunAsync(accessToken, async () =>
-        {
-            var result = await GraphQLInvocation.ExecuteAsync(() => _executor.ExecuteAsync(
-                UserOperation.OperationName,
-                UserOperation.Document,
-                null,
-                UserOperation.Parse,
-                ct)).ConfigureAwait(false);
-            GraphQLInvocation.EnsureNoErrors(result);
-            return result.Data?.User;
-        });
-
     public Task<IUserBiddingActivity_UserBiddingActivity?> UserBiddingActivityAsync(
         UserBiddingActivityInput input,
         string? accessToken = null,

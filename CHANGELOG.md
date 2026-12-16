@@ -1,5 +1,11 @@
 # ChangeLog
 
+## 0.6.0 (12/16/2026)
+
+**Breaking changes**
+- The following operations were removed from `AccountGraphQLClient`:
+  - `UserAsync`
+
 ## 0.5.1 (12/11/2026)
 
 ### Security
