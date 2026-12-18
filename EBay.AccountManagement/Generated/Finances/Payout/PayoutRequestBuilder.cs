@@ -33,15 +33,15 @@ namespace EBay.AccountManagement.Generated.Finances.Payout
     public partial class PayoutRequestBuilder : BaseRequestBuilder
     {
         /// <summary>Gets an item from the EBay.AccountManagement.Generated.Finances.payout.item collection</summary>
-        /// <param name="position">This path parameter is used to specify the unique identifier of the payout being retrieved. &lt;br&gt;&lt;br&gt;Use the &lt;a href=&quot;/develop/api/sell/finances_api#sell-finances_api-payout-getpayouts&quot;&gt;getPayouts&lt;/a&gt; method to retrieve payout IDs, or check Seller Hub to get the payout ID. </param>
-        /// <returns>A <see cref="global::EBay.AccountManagement.Generated.Finances.Payout.Item.Payout_ItemRequestBuilder"/></returns>
-        public global::EBay.AccountManagement.Generated.Finances.Payout.Item.Payout_ItemRequestBuilder this[string position]
+        /// <param name="position">This path parameter is used to specify the unique identifier of the payout being retrieved.&lt;br&gt;&lt;br&gt;Use the &lt;a href=&quot;/develop/api/sell/finances_api#sell-finances_api-payout-getpayouts&quot;&gt;getPayouts&lt;/a&gt; method to retrieve payout IDs, or check Seller Hub to get the payout ID.</param>
+        /// <returns>A <see cref="global::EBay.AccountManagement.Generated.Finances.Payout.Item.WithPayout_ItemRequestBuilder"/></returns>
+        public global::EBay.AccountManagement.Generated.Finances.Payout.Item.WithPayout_ItemRequestBuilder this[string position]
         {
             get
             {
                 var urlTplParams = new Dictionary<string, object>(PathParameters);
-                urlTplParams.Add("payout_%2Did", position);
-                return new global::EBay.AccountManagement.Generated.Finances.Payout.Item.Payout_ItemRequestBuilder(urlTplParams, RequestAdapter);
+                urlTplParams.Add("payout_id", position);
+                return new global::EBay.AccountManagement.Generated.Finances.Payout.Item.WithPayout_ItemRequestBuilder(urlTplParams, RequestAdapter);
             }
         }
         /// <summary>
