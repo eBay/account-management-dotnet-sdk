@@ -7,7 +7,13 @@ Manage business policies, custom policies, rate tables, sales tax, program opt-i
 
 ## Installation
 
-The package `EBay.AccountManagement` is not on nuget.org yet. Reference the project, or build the package and add it to a local feed:
+Install from [NuGet](https://www.nuget.org/packages/EBay.AccountManagement):
+
+```bash
+dotnet add package EBay.AccountManagement
+```
+
+Or build from source:
 
 ```bash
 dotnet pack EBay.AccountManagement -c Release -o artifacts/packages
