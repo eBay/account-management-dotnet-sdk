@@ -37,7 +37,7 @@ namespace EBay.AccountManagement.Generated.AccountV1.Models
 #else
         public string Category { get; set; }
 #endif
-        /// <summary>Name of the domain ,or primary system, of the service or application where the error occurred.</summary>
+        /// <summary>Name of the domain, or primary system, of the service or application where the error occurred.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Domain { get; set; }

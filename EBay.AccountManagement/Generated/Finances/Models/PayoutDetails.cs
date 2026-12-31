@@ -22,7 +22,7 @@ using System;
 namespace EBay.AccountManagement.Generated.Finances.Models
 {
     /// <summary>
-    /// This type provide payout details for a split-payout case. This type is only applicable for split payouts.
+    /// This type provides payout details for a split-payout case. This type is only applicable for split payouts.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class PayoutDetails : IAdditionalDataHolder, IParsable

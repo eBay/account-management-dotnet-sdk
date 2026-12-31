@@ -22,7 +22,7 @@ using System;
 namespace EBay.AccountManagement.Generated.Finances.Models
 {
     /// <summary>
-    /// This type is used for provide information about a fee that is charged against an order.
+    /// This type is used to provide information about a fee that is charged against an order.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class Fee : IAdditionalDataHolder, IParsable

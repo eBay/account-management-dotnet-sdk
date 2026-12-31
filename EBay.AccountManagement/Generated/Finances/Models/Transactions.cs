@@ -57,7 +57,7 @@ namespace EBay.AccountManagement.Generated.Finances.Models
 #else
         public string Prev { get; set; }
 #endif
-        /// <summary>This integer value is the total amount of monetary transactions in the result set based on the current input criteria. Based on the total number of monetary transactions that match the criteria, and on the &lt;strong&gt;limit&lt;/strong&gt; and &lt;strong&gt;offset&lt;/strong&gt; values, there may be additional pages in the results set.</summary>
+        /// <summary>This integer value is the total number of monetary transactions in the result set based on the current input criteria. Based on the total number of monetary transactions that match the criteria, and on the &lt;strong&gt;limit&lt;/strong&gt; and &lt;strong&gt;offset&lt;/strong&gt; values, there may be additional pages in the results set.</summary>
         public long? Total { get; set; }
         /// <summary>An array of one or more monetary transactions that match the input criteria. Details for each monetary transaction may include the unique identifier of the order associated with the monetary transaction, the status of the transaction, the amount of the order, the order&apos;s buyer, and the unique identifier of the payout (if a payout has been initiated/issued for the order).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

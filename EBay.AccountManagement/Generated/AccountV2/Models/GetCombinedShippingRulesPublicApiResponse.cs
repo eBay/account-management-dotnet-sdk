@@ -29,7 +29,7 @@ namespace EBay.AccountManagement.Generated.AccountV2.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>This container will show one or more calculated shipping rules set up for that seller on that ebay marketplace.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; This will not be returned if a calculated handling rule is not set up for that seller on that eBay marketplace</summary>
+        /// <summary>This container will show one or more calculated shipping rules set up for that seller on that eBay marketplace.&lt;br&gt;&lt;br&gt;&lt;span class=&quot;tablenote&quot;&gt;&lt;b&gt;Note:&lt;/b&gt; This will not be returned if a calculated handling rule is not set up for that seller on that eBay marketplace</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.AccountManagement.Generated.AccountV2.Models.CalculatedHandlingRuleType? CalculatedHandlingRule { get; set; }
@@ -47,7 +47,7 @@ namespace EBay.AccountManagement.Generated.AccountV2.Models
 #endif
         /// <summary>This field is represented by one of the values in the &lt;a href=&quot;/develop/api/sell/account_api_v2#sell-account_api_v2-combined_shipping_rules-getcombinedshippingrules.getcombinedshippingrulesresponse.combinedduration&quot; target=&quot;_blank&quot;&gt;CombinedPaymentPeriodEnum&lt;/a&gt;.</summary>
         public global::EBay.AccountManagement.Generated.AccountV2.Models.CombinedPaymentPeriodEnum? CombinedDuration { get; set; }
-        /// <summary>This container will show one or more flat shipping rules set up for that seller on that ebay marketplace.</summary>
+        /// <summary>This container will show one or more flat shipping rules set up for that seller on that eBay marketplace.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.AccountManagement.Generated.AccountV2.Models.FlatShippingRuleType? FlatShippingRule { get; set; }

@@ -139,7 +139,7 @@ namespace EBay.AccountManagement.Generated.Finances.Order_earnings
             /// <summary>This parameter can be used to specify the number of records to skip before returning results. This parameter is commonly used with the &lt;code&gt;limit&lt;/code&gt; parameter to retrieve the next page of results.&lt;br&gt;&lt;br&gt;&lt;b&gt;Maximum:&lt;/b&gt; 10,000&lt;br&gt;&lt;b&gt;Default:&lt;/b&gt; 0</summary>
             [QueryParameter("offset")]
             public int? Offset { get; set; }
-            /// <summary>Sort order for a collection of resources. Available value: orderCreationDate For implementation help, refer to eBay API documentation at https://developer.ebay.com/api-docs/sell/finances/types/sqa:SortField</summary>
+            /// <summary>Sort order for a collection of resources. Available value: orderCreationDate. For implementation help, refer to eBay API documentation at https://developer.ebay.com/api-docs/sell/finances/types/sqa:SortField</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("sort")]

@@ -22,7 +22,7 @@ using System;
 namespace EBay.AccountManagement.Generated.Finances.Models
 {
     /// <summary>
-    /// This type defines a summarized view of earnings information derived from one order. It defines fields that provides a summarized view of earnings information derived from one order including aggregated financial values for gross amount, expenses, earnings, and refunds. 
+    /// This type defines a summarized view of earnings information derived from one order. It defines fields that provide a summarized view of earnings information derived from one order including aggregated financial values for gross amount, expenses, earnings, and refunds. 
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class EarningsSummary : IAdditionalDataHolder, IParsable

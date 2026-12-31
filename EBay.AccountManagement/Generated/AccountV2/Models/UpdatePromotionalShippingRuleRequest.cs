@@ -22,7 +22,7 @@ using System;
 namespace EBay.AccountManagement.Generated.AccountV2.Models
 {
     /// <summary>
-    /// This type defines a request to update promotional shipping rule.
+    /// This type defines a request to update a promotional shipping rule.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class UpdatePromotionalShippingRuleRequest : IAdditionalDataHolder, IParsable

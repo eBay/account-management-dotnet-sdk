@@ -44,7 +44,7 @@ namespace EBay.AccountManagement.Generated.AccountV1.Models
 #else
         public string SalesTaxJurisdictionId { get; set; }
 #endif
-        /// <summary>This parameter specifies the sales tax rate for the specified &lt;b&gt;salesTaxJurisdictionId&lt;/b&gt;. When applicable to an order, this sales tax rate will be applied to the sales price. The &lt;b&gt;shippingAndHandlingTaxed&lt;/b&gt; value indicates whether or not sales tax is also applied to shipping and handling charges&lt;br&gt;&lt;br&gt;Although it is a string, a percentage value is set here, such as &lt;code&gt;7.75&lt;/code&gt;.</summary>
+        /// <summary>This parameter specifies the sales tax rate for the specified &lt;b&gt;salesTaxJurisdictionId&lt;/b&gt;. When applicable to an order, this sales tax rate will be applied to the sales price. The &lt;b&gt;shippingAndHandlingTaxed&lt;/b&gt; value indicates whether or not sales tax is also applied to shipping and handling charges.&lt;br&gt;&lt;br&gt;Although it is a string, a percentage value is set here, such as &lt;code&gt;7.75&lt;/code&gt;.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? SalesTaxPercentage { get; set; }

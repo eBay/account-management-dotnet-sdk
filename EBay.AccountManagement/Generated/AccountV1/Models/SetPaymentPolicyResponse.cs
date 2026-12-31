@@ -22,7 +22,7 @@ using System;
 namespace EBay.AccountManagement.Generated.AccountV1.Models
 {
     /// <summary>
-    /// Complex type that that gets populated with a response containing a payment policy.
+    /// Complex type that gets populated with a response containing a payment policy.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class SetPaymentPolicyResponse : IAdditionalDataHolder, IParsable

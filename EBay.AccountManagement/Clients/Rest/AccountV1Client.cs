@@ -55,7 +55,7 @@ public sealed class AccountV1Client
         }, ct));
 
     /// <summary>
-    /// This method creates a new custom policy that specifies the seller's terms for complying with local governmental regulations. Each Custom Policy targets a <b>policyType</b>. Multiple policies may be created as using the following custom policy types:
+    /// This method creates a new custom policy that specifies the seller's terms for complying with local governmental regulations. Each Custom Policy targets a <b>policyType</b>. Multiple policies may be created using the following custom policy types:
     /// - PRODUCT_COMPLIANCE: Product Compliance policies disclose product information as required for regulatory compliance.
     /// <b>Note:</b> A maximum of 60 Product Compliance policies per seller may be created.
     /// - TAKE_BACK: Takeback policies describe the seller's legal obligation to take back a previously purchased item when the buyer purchases a new one.
@@ -384,7 +384,7 @@ public sealed class AccountV1Client
 
     /// <summary>
     /// This method opts the seller in to an eBay seller program. Refer to the <see href="https://developer.ebay.com/develop/api/sell/account_api_v1#sell-account_api_v1-program-optintoprogram.programtypeenum">ProgramTypeEnum</see> for information about available eBay seller programs.
-    /// <b>Note:</b> It can take up to 24-hours for eBay to process your request to opt-in to a Seller Program. Use the <see href="https://developer.ebay.com/develop/api/sell/account_api_v1#sell-account_api_v1-program-getoptedinprograms">getOptedInPrograms</see> call to check the status of your request after the processing period has passed.
+    /// <b>Note:</b> It can take up to 24 hours for eBay to process your request to opt-in to a Seller Program. Use the <see href="https://developer.ebay.com/develop/api/sell/account_api_v1#sell-account_api_v1-program-getoptedinprograms">getOptedInPrograms</see> call to check the status of your request after the processing period has passed.
     /// </summary>
     public Task OptInToProgramAsync(
         Program body,
