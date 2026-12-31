@@ -65,7 +65,7 @@ namespace EBay.AccountManagement.Generated.AccountV2.Models
 #else
         public global::EBay.AccountManagement.Generated.AccountV2.Models.SetItemsAwaitingPaymentPreferencesType ItemsAwaitingPaymentPreferences { get; set; }
 #endif
-        /// <summary>This boolean field is included if the seller wishes to toggle the setting that controls whether or not the seller is opted into the Out-of-Stock feature. With this feature, a multiple quantity fixed price listing that runs out of stock will be hidden from eBay search but kept alive. Once the sellers add quantity to the listing, the listing will become active and available again.</summary>
+        /// <summary>This boolean field is included if the seller wishes to toggle the setting that controls whether or not the seller is opted into the Out-of-Stock feature. With this feature, a multiple quantity fixed price listing that runs out of stock will be hidden from eBay search but kept alive. Once the seller adds quantity to the listing, the listing will become active and available again.</summary>
         public bool? OutOfStockControlPreference { get; set; }
         /// <summary>This boolean field is included if the seller wishes to toggle the setting that controls whether or not the buyer is expected to provide a shipping phone number upon checkout. Some shipping carriers require the receiver&apos;s phone number.</summary>
         public bool? PurchaseReminderEmailPreferences { get; set; }

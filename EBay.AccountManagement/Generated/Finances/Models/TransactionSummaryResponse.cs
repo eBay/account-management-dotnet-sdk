@@ -29,7 +29,7 @@ namespace EBay.AccountManagement.Generated.Finances.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Total adjustment amount for given payee within a specified period.</summary>
+        /// <summary>Total adjustment amount for a given payee within a specified period.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.AccountManagement.Generated.Finances.Models.Amount? AdjustmentAmount { get; set; }
@@ -39,9 +39,9 @@ namespace EBay.AccountManagement.Generated.Finances.Models
 #endif
         /// <summary>The credit debit sign indicator for adjustment.</summary>
         public global::EBay.AccountManagement.Generated.Finances.Models.BookingEntryEnum? AdjustmentBookingEntry { get; set; }
-        /// <summary>Total adjustment count for given payee within a specified period.</summary>
+        /// <summary>Total adjustment count for a given payee within a specified period.</summary>
         public long? AdjustmentCount { get; set; }
-        /// <summary>The total balance transfer amount for given payee within the specified period.</summary>
+        /// <summary>The total balance transfer amount for a given payee within the specified period.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.AccountManagement.Generated.Finances.Models.Amount? BalanceTransferAmount { get; set; }
@@ -51,7 +51,7 @@ namespace EBay.AccountManagement.Generated.Finances.Models
 #endif
         /// <summary>The credit debit sign indicator for the balance transfer.</summary>
         public global::EBay.AccountManagement.Generated.Finances.Models.BookingEntryEnum? BalanceTransferBookingEntry { get; set; }
-        /// <summary>The total balance transfer count for given payee within the specified period.</summary>
+        /// <summary>The total balance transfer count for a given payee within the specified period.</summary>
         public long? BalanceTransferCount { get; set; }
         /// <summary>This amount is the total dollar value of all the seller&apos;s sales and/or credits that match the input criteria.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -77,7 +77,7 @@ namespace EBay.AccountManagement.Generated.Finances.Models
         public global::EBay.AccountManagement.Generated.Finances.Models.BookingEntryEnum? DisputeBookingEntry { get; set; }
         /// <summary>This integer value indicates the total number of payment disputes.</summary>
         public long? DisputeCount { get; set; }
-        /// <summary>The sum of all &lt;code&gt;LOAN_REPAYMENT&lt;/code&gt; transactions (i.e., debit and credit,) that match the input criteria.</summary>
+        /// <summary>The sum of all &lt;code&gt;LOAN_REPAYMENT&lt;/code&gt; transactions (i.e., debit and credit) that match the input criteria.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.AccountManagement.Generated.Finances.Models.Amount? LoanRepaymentAmount { get; set; }
@@ -85,11 +85,11 @@ namespace EBay.AccountManagement.Generated.Finances.Models
 #else
         public global::EBay.AccountManagement.Generated.Finances.Models.Amount LoanRepaymentAmount { get; set; }
 #endif
-        /// <summary>The enumeration value indicates whether the &lt;code&gt;loanRepaymentAmount&lt;/code&gt; is a &lt;code&gt;DEBIT&lt;/code&gt; against, or a &lt;code&gt;CREDIT&lt;/code&gt; to, the sellers&apos;s account.</summary>
+        /// <summary>The enumeration value indicates whether the &lt;code&gt;loanRepaymentAmount&lt;/code&gt; is a &lt;code&gt;DEBIT&lt;/code&gt; against, or a &lt;code&gt;CREDIT&lt;/code&gt; to, the seller&apos;s account.</summary>
         public global::EBay.AccountManagement.Generated.Finances.Models.BookingEntryEnum? LoanRepaymentBookingEntry { get; set; }
         /// <summary>This integer value indicates the total number of &lt;code&gt;LOAN_REPAYMENT&lt;/code&gt; transactions.</summary>
         public long? LoanRepaymentCount { get; set; }
-        /// <summary>The total non-sale charge amount for given payee within a specified period.</summary>
+        /// <summary>The total non-sale charge amount for a given payee within a specified period.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.AccountManagement.Generated.Finances.Models.Amount? NonSaleChargeAmount { get; set; }
@@ -99,7 +99,7 @@ namespace EBay.AccountManagement.Generated.Finances.Models
 #endif
         /// <summary>The credit/debit sign indicator for the non-sale charge.</summary>
         public global::EBay.AccountManagement.Generated.Finances.Models.BookingEntryEnum? NonSaleChargeBookingEntry { get; set; }
-        /// <summary>The total non-sale charge count for given payee within a specified period.</summary>
+        /// <summary>The total non-sale charge count for a given payee within a specified period.</summary>
         public long? NonSaleChargeCount { get; set; }
         /// <summary>This amount is the total dollar value of order sales where the associated funds are on hold.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

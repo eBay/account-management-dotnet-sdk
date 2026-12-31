@@ -22,7 +22,7 @@ using System;
 namespace EBay.AccountManagement.Generated.AccountV1.Models
 {
     /// <summary>
-    /// The response object containing the sellers status with regards to the specified payment program.
+    /// The response object containing the seller&apos;s status with regards to the specified payment program.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class PaymentsProgramResponse : IAdditionalDataHolder, IParsable

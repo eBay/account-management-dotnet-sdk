@@ -22,7 +22,7 @@ using System;
 namespace EBay.AccountManagement.Generated.AccountV2.Models
 {
     /// <summary>
-    /// This container indicates whether or not the seller is opted into Business Policies. If a seller is opted into Business Policies, they must use Payment,Return, and Shipping business policies instead of individual payment, return, and shipping fields.
+    /// This container indicates whether or not the seller is opted into Business Policies. If a seller is opted into Business Policies, they must use Payment, Return, and Shipping business policies instead of individual payment, return, and shipping fields.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class SellerProfilePreferencesType : IAdditionalDataHolder, IParsable

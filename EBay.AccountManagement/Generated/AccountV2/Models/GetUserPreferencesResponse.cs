@@ -67,7 +67,7 @@ namespace EBay.AccountManagement.Generated.AccountV2.Models
 #endif
         /// <summary>This boolean field indicates whether or not the seller is opted into the Global Shipping Program on the eBay marketplace. &lt;/br&gt;&lt;b&gt;Note&lt;/b&gt;: The Global Shipping Program is only available for the eBay UK marketplace.</summary>
         public bool? OfferGlobalShippingProgramPreference { get; set; }
-        /// <summary>This boolean field indicates whether or not the seller is opted into the Out-of-Stock feature. With this feature, a multiple quantity fixed price listing that runs out of stock will be hidden from eBay search but kept alive. Once the sellers add quantity to the listing, the listing will become active and available again.</summary>
+        /// <summary>This boolean field indicates whether or not the seller is opted into the Out-of-Stock feature. With this feature, a multiple quantity fixed price listing that runs out of stock will be hidden from eBay search but kept alive. Once the seller adds quantity to the listing, the listing will become active and available again.</summary>
         public bool? OutOfStockControlPreference { get; set; }
         /// <summary>This boolean field indicates whether or not the seller specifies an international shipping service to a particular country for a given listing, the specified service will take precedence and be the listing&apos;s default international shipping option for buyers in that country, rather than the Global Shipping Program. &lt;/br&gt;&lt;b&gt;Note&lt;/b&gt;: The Global Shipping Program is only available for the eBay UK marketplace.</summary>
         public bool? OverrideGspServiceWithIntlServicePreference { get; set; }

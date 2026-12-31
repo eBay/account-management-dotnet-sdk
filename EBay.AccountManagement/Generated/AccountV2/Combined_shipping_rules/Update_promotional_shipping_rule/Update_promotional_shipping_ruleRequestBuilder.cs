@@ -50,7 +50,7 @@ namespace EBay.AccountManagement.Generated.AccountV2.Combined_shipping_rules.Upd
         /// <summary>
         /// This method updates an existing promotional shipping rule to adjust discount thresholds, eligibility criteria, or duration for the seller.
         /// </summary>
-        /// <param name="body">This type is used for updating an existing promotional combined-shipping rules.</param>
+        /// <param name="body">This type is used for updating an existing promotional combined-shipping rule.</param>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::EBay.AccountManagement.Generated.AccountV2.Models.Error">When receiving a 400 status code</exception>
@@ -77,7 +77,7 @@ namespace EBay.AccountManagement.Generated.AccountV2.Combined_shipping_rules.Upd
         /// This method updates an existing promotional shipping rule to adjust discount thresholds, eligibility criteria, or duration for the seller.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
-        /// <param name="body">This type is used for updating an existing promotional combined-shipping rules.</param>
+        /// <param name="body">This type is used for updating an existing promotional combined-shipping rule.</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable

@@ -45,7 +45,7 @@ namespace EBay.AccountManagement.Generated.AccountV2.Models
 #else
         public string CombinedShippingRuleName { get; set; }
 #endif
-        /// <summary>This containter defines the additional monetary charge applied for each extra item when multiple items are shipped together.</summary>
+        /// <summary>This container defines the additional monetary charge applied for each extra item when multiple items are shipped together.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::EBay.AccountManagement.Generated.AccountV2.Models.Amount? EachAdditionalAmount { get; set; }
